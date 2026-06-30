@@ -1,7 +1,7 @@
 """
 Hydrogen Pre-FEED Calculator — first-principles screening tool
 Physics: Faraday efficiency, thermoneutral voltage, adiabatic compression
-For full feasibility: plantdesign.ai (Aidevo Hydrogen Engine)
+For full feasibility: aidevo.ai (Aidevo Hydrogen Engine)
 """
 
 import argparse
@@ -71,7 +71,7 @@ def run_calc(power_mw, hours_per_year, elec_type, p_out_bar, wacc=0.08, lifetime
     print(f"\n  LCOH estimate:        €{lcoh:.2f}/kg")
     print(f"  (WACC {wacc*100:.0f}%, {lifetime}yr, €{power_cost_eur_mwh}/MWh power)")
     print(f"\n  ⚠  Class 5 estimate only. For bankable feasibility:")
-    print(f"     → plantdesign.ai (Aidevo Hydrogen Engine)")
+    print(f"     → aidevo.ai (Aidevo Hydrogen Engine)")
     print(f"{'='*55}\n")
 
 if __name__ == "__main__":

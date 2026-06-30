@@ -39,7 +39,7 @@ LCOH estimate:      €3.8–5.2/kg (8% WACC, 20yr, €50/MWh power)
 This tool covers order-of-magnitude screening. For bankable feasibility studies
 with regulatory coverage, site-specific optimization, and multi-scenario DCF:
 
-→ [plantdesign.ai](https://www.plantdesign.ai) — Aidevo's Hydrogen Feasibility Engine  
+→ [aidevo.ai](https://aidevo.ai) — Aidevo's Hydrogen Feasibility Engine  
 Reduces 8–12 week consultant studies to minutes. Used by EPCs and project developers.
 
 ## Limitations
